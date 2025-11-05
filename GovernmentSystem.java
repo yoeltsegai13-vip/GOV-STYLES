@@ -7,14 +7,17 @@ public class GovernmentSystem {
         System.out.println("=== Government Department Details ===");
 
         health.displayDetails();
+        health.showBudgetInfo();
         System.out.println("Budget used (30%): $" + health.calculateBudgetUsage(30) + " million");
         System.out.println("--------------------------------------");
 
         education.displayDetails();
+        education.showBudgetInfo();
         System.out.println("Budget used (25%): $" + education.calculateBudgetUsage(25) + " million");
         System.out.println("--------------------------------------");
 
         defense.displayDetails();
+        defense.showBudgetInfo();
         System.out.println("Budget used (40%): $" + defense.calculateBudgetUsage(40) + " million");
         System.out.println("--------------------------------------");
     }

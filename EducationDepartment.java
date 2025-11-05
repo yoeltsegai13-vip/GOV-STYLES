@@ -12,4 +12,7 @@ class EducationDepartment extends GovernmentDepartment {
         System.out.println("Budget: $" + budget + " million");
         System.out.println("Schools Managed: " + numberOfSchools);
     }
+    public void showSchoolCount() {
+        System.out.println(departmentName + " oversees " + numberOfSchools + " schools.");
+    }
 }

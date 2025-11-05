@@ -12,5 +12,8 @@ class HealthDepartment extends GovernmentDepartment {
         System.out.println("Budget: $" + budget + " million");
         System.out.println("Hospitals Managed: " + numberOfHospitals);
     }
+    public void showHospitalCount() {
+        System.out.println(departmentName + " manages " + numberOfHospitals + " hospitals.");
+    }
 }
 

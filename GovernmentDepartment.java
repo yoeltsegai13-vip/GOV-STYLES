@@ -15,6 +15,9 @@
     public double calculateBudgetUsage(double percentage) {
         return (budget * percentage) / 100;
     }
+     public void showDepartmentName() {
+         System.out.println("Department Name: " + departmentName);
+     }
 }
 
 

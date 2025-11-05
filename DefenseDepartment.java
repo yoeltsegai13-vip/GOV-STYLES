@@ -12,4 +12,7 @@ class DefenseDepartment extends GovernmentDepartment {
         System.out.println("Budget: $" + budget + " million");
         System.out.println("Active Soldiers: " + numberOfSoldiers);
     }
+    public void showSoldierCount() {
+        System.out.println(departmentName + " has " + numberOfSoldiers + " active soldiers.");
+    }
 }
